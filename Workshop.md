@@ -8,7 +8,9 @@ This page illustrates how to submit custom video/audio effects to the [Steam Wor
 
 Effects can easily be created using a template from within the software.
 
-To do so, open Nonsensical Video Generator and head to the **Effects** tab. Then, click on the **Workshop Effect Management** button to start the process.
+To do so, open **Nonsensical Video Generator** and head to the **Effects** tab.
+
+Then, click on the **Workshop Effect Management** button to start the process.
 
 ![Workshop Effect Management Button](https://i.imgur.com/0j1mnDr.png)
 
