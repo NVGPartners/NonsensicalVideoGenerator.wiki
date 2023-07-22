@@ -1,5 +1,7 @@
 This page illustrates how to submit custom video/audio effects to the [Steam Workshop](https://steamcommunity.com/workshop/browse/?appid=2516360).
 
+For further Lua documentation, see [Lua Documentation](Lua-Documentation).
+
 ## Prerequisites
 
 - [Nonsensical Video Generator](https://store.steampowered.com/app/2516360/Nonsensical_Video_Generator/) installed on Steam.
