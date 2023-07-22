@@ -63,7 +63,6 @@ When writing the `Query()` function, you can define your own libraries by adding
     ["path"] = "example",
     ["type"] = "video"
 }
-}
 ```
 
 `name` is the name of the library that will be shown to the user in the **Library** tab.
