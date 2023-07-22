@@ -1,5 +1,3 @@
-# Lua Documentation
-
 This page contains the documentation for the Lua effect API.
 
 ## Querying and Libraries
