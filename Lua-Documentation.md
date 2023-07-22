@@ -155,7 +155,7 @@ This table contains user-configurable settings for the plugin.
 
 All settings are keyed by their name with their value returned as a `string`.
 
-See: [Querying-and-Libraries](#querying-and-libraries)
+See: [Querying and Libraries](#querying-and-libraries)
 
 ### functions
 
