@@ -20,7 +20,8 @@ Then, click on the **Workshop Effect Management** button to start the process.
 The following interactable controls are available:
 
 - **Effect Name** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
-    - The name of the effect. This will be used as the title of the effect in the Steam Workshop and will be suffixed by "Effect".
+    - The name of the effect. This will be used as the title of the effect in the Steam Workshop.
+    - The title on the Steam Workshop will be suffixed by `Effect`. This does not affect the name or file name.
     - Default: `My Effect`
 - **Effect File Name** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
     - The internal name of the effect. This will be used as the name of the effect's folder and file under a `.lua` extension.
