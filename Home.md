@@ -4,13 +4,11 @@ Welcome to the [Nonsensical Video Generator](https://store.steampowered.com/app/
 
 See the [Workshop](Workshop) page for information on how to author video/audio effects.
 
+Check out [Lua Documentation](Lua-Documentation) for more in-depth documentation on scripting.
+
 ## Troubleshooting
 
 Need help? Submit an [issue](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/issues), post a [discussion](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/discussions), or join the [Discord](https://discord.gg/8ppmspR6Wh).
-
-## Contributing
-
-Want to contribute? Check out the [Contributing](Contributing) page.
 
 ## License
 
