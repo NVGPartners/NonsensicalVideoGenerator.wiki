@@ -116,8 +116,38 @@ You can change this by selecting a different image otherwise.
 
 The recommended thumbnail size is **256x256** or a larger square image.
 
+## Viewing the Workshop Page
+
+Once published, you can view the effect's workshop page by clicking on **View Workshop** ![Button](https://i.imgur.com/t7CLmjK.png) in the effect's **Settings**.
+
+While it's optional, you may edit the description of the effect to better describe it.
+
+See the [Remix Effect](https://steamcommunity.com/sharedfiles/filedetails/?id=3007116303) listing on the Steam Workshop for an example.
+
+```bbcode
+Remix Effect
+```
+
+```bbcode
+Applies a stutter loop to the beat.
+Uses the Remix library.
+
+[h2]Default Media[/h2]
+Press "Click to Download Media" in the Remix library and copy below:
+[code]https://cdn.discordapp.com/attachments/1131732482404913163/1131785721590599731/300_this_is_sparta.mp3
+https://cdn.discordapp.com/attachments/1131732482404913163/1131785720198090922/300_this_is_sparta_alt.mp3
+https://cdn.discordapp.com/attachments/1131732482404913163/1131785720525230150/trance_v4.mp3
+https://cdn.discordapp.com/attachments/1131732482404913163/1131785721154371585/trance_v4_alt.mp3[/code]
+Then paste in the software to download them.
+```
+
+Listing library types and recommended media is not performed by the template.
+
+You will need to do this yourself.
+
 ## Updating the Effect
 
 To update the effect at any time, head to the **Effects** tab, click on your effect's **Settings** button, and then click on **Publish** ![Button](https://i.imgur.com/t7CLmjK.png) again.
 
 If you see **View Workshop** ![Button](https://i.imgur.com/t7CLmjK.png), then the effect can be updated without creating a listing.
+
