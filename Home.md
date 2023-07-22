@@ -1,6 +1,6 @@
 Welcome to the [Nonsensical Video Generator](https://store.steampowered.com/app/2516360/Nonsensical_Video_Generator/) wiki!
 
-## Workshop
+## Effects
 
 See the [Workshop](Workshop) page for information on how to author video/audio effects.
 
