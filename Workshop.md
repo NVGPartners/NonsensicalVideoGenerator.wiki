@@ -12,8 +12,26 @@ To do so, open **Nonsensical Video Generator** and head to the **Effects** tab.
 
 Then, click on the **Workshop Effect Management** button to start the process.
 
-![Workshop Effect Management Button](https://i.imgur.com/0j1mnDr.png)
+![Workshop Effect Management Button](https://i.imgur.com/1LBAHIO.png) ![Workshop Effect Management Subpage](https://i.imgur.com/l0hXspA.png)
 
-This will open the **Workshop Effect Management** subpage.
+### Interactables
 
-![Workshop Effect Management Subpage](https://i.imgur.com/l0hXspA.png)
+The following interactable controls are available:
+
+- **Effect Name** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
+    - The name of the effect. This will be used as the title of the effect in the Steam Workshop and will be suffixed by "Effect".
+    - Default: `My Effect`
+- **Effect File Name** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
+    - The internal name of the effect. This will be used as the name of the effect's folder and file under a `.lua` extension.
+    - Default: `myeffect`
+- **Minimal Template** ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png)
+    - Toggles whether to use the minimal template or not.
+    - Default: `Off`
+- **Back** ![Button](https://i.imgur.com/t7CLmjK.png)
+    - Returns to the **Effects** tab.
+- **Reload All** ![Button](https://i.imgur.com/t7CLmjK.png)
+    - Removes all effect libraries, updates Steam Workshop subscriptions, and re-queries Lua scripts.
+    - This should be pressed after updating the effect script as they are only run once otherwise.
+- **Create** ![Button](https://i.imgur.com/t7CLmjK.png)
+    - Creates the effect using the specified parameters and returns to the **Effects** tab.
+
