@@ -2,7 +2,8 @@ This page illustrates how to submit custom video/audio effects to the [Steam Wor
 
 ## Prerequisites
 
-* [Nonsensical Video Generator](https://store.steampowered.com/app/2516360/Nonsensical_Video_Generator/) installed on Steam.
+- [Nonsensical Video Generator](https://store.steampowered.com/app/2516360/Nonsensical_Video_Generator/) installed on Steam.
+- [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Creating an Effect
 
@@ -35,3 +36,88 @@ The following interactable controls are available:
 - **Create** ![Button](https://i.imgur.com/t7CLmjK.png)
     - Creates the effect using the specified parameters and returns to the **Effects** tab.
 
+### Editing the Effect
+
+Once created, the effect can be edited by clicking on its name in the effect list.
+
+This will open `code` on your computer, which is the application name for **Visual Studio Code**.
+
+##### See [**Prerequisites**](#prerequisites) for more information.
+
+Your **Visual Studio Code** window should look like this:
+
+<img src="https://i.imgur.com/kBSULID.png" width="50%" height="50%">
+
+The built-in documentation of the non-minimal template should be enough to get you started.
+
+The effect created by the template will perform a speed up or slow down with either an increase in contrast or inverted colors.
+
+### Effect Settings and Libraries
+
+The effect template uses the following settings:
+
+- **Chance Roll** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
+    - Out of 100, chance for which effect to apply.
+    - This is what determines whether to slow down or speed up the video.
+    - Default: `50`
+
+No libraries are used by default, but if you are using any, you should add them to the `libraries` table in the `Query` function.
+
+##### See the built-in documentation for more information.
+
+### Testing the Effect
+
+To test the effect, head back to **Nonsensical Video Generator**, head to the **Effects** tab, click on the **Workshop Effect Management** button, and then finally click **Reload All** ![Button](https://i.imgur.com/t7CLmjK.png) to update the effect libraries.
+
+This page will be kept open when you visit a different tab, such as the **Generate** tab.
+
+To test the effect, make sure it's the only effect enabled and then visit the **Generate** tab.
+
+You might want to increase the **Effect Chance** ![Text Entry](https://i.imgur.com/Wf9eeqF.png) to make it more likely to appear.
+
+Once ready, click on **Start Rendering** ![Button](https://i.imgur.com/t7CLmjK.png) to start the rendering process.
+
+### Debugging the Effect
+
+To view debugging and other useful information, press `F5` to open the console.
+
+![Console](https://i.imgur.com/G0FHiGJ.png)
+
+## Selecting Workshop Tags
+
+Once you're happy with the effect, you can publish it to the Steam Workshop.
+
+To do so, head to the **Effects** tab, click on your effect's **Settings** button, and then click on **Publish** ![Button](https://i.imgur.com/t7CLmjK.png).
+
+You will be prompted to select a few tags with toggle switches ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png) next to them.
+
+![Workshop Tags Subpage](https://i.imgur.com/EPA2kaT.png)
+
+By default, the effect template would use the following tags:
+
+- **Video** ![Toggle Switch (On)](https://i.imgur.com/3lDUPB2.png)
+    - This effect applies contrast and color changes to the video.
+    - Therefore, it is a video effect.
+- **Audio** ![Toggle Switch (On)](https://i.imgur.com/3lDUPB2.png)
+    - This effect primarily slows down or speeds up the video and audio.
+    - Because the audio is affected, this is an audio effect.
+
+No libraries are used by default, but if you are using any, you should select the appropriate tags.
+
+### Publishing the Effect
+
+After selecting tags, click on **Submit** ![Button](https://i.imgur.com/t7CLmjK.png) to choose a thumbnail and publish the effect.
+
+By default, the effect template would use the following thumbnail:
+
+![Thumbnail](https://i.imgur.com/Emt7IZh.png)
+
+You can change this by selecting a different image otherwise.
+
+The recommended thumbnail size is **256x256** or a larger square image.
+
+## Updating the Effect
+
+To update the effect at any time, head to the **Effects** tab, click on your effect's **Settings** button, and then click on **Publish** ![Button](https://i.imgur.com/t7CLmjK.png) again.
+
+If you see **View Workshop** ![Button](https://i.imgur.com/t7CLmjK.png), then the effect can be updated without creating a listing.
