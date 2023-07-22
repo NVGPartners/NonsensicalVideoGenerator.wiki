@@ -3,6 +3,10 @@
   <img width=25% src="https://i.imgur.com/Dc34oSC.png">
 </a>
 <br>
-<a align="center" href="https://steamcommunity.com/app/2516360/workshop/" target="_blank" alt="Nonsensical Video Generator Steam Workshop"  title="Steam Workshop">
+<a href="https://steamcommunity.com/app/2516360/workshop/" target="_blank" alt="Nonsensical Video Generator Steam Workshop" title="Steam Workshop">
   <img width=25% src="https://i.imgur.com/Bz3Nf6O.png">
+</a>
+<br>
+<a href="https://discord.gg/8ppmspR6Wh" target="_blank" alt="Nonsensical Video Generator Discord" title="Discord">
+  <img width=25% src="https://i.imgur.com/X5CC4vv.png">
 </a>
