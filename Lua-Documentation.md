@@ -1,5 +1,7 @@
 This page contains the documentation for the Lua effect API.
 
+For instructions on how to create an effect and submit it to the Steam Workshop, see [Workshop](Workshop).
+
 ## Querying and Libraries
 
 The Lua effect API allows your effect to define its own custom settings that can be configured by the user.
