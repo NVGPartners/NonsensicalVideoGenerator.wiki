@@ -40,14 +40,14 @@ The setting `Display Name` will be shown to the user in the root **Effects** tab
 
 | Type | Description |
 | ---- | ----------- |
-| `int` `integer` `number` | A text input that only accepts numbers. |
-| `float` `double` `decimal` | A text input that only accepts decimals. |
-| `alphabetic` `alphabetical` `alphabet` | A text input that only accepts letters. |
-| `alphanumeric` `alphanumeral` `alphanumerical` | A text input that only accepts letters and numbers. |
-| `string` `text` | A text input that only accepts letters, numbers, and spaces. |
-| `bool` `boolean` `switch` | A toggle switch with only two states, `0` and `1`. |
+| `int` `integer` `number` | A text entry box ![Text Entry](https://i.imgur.com/Wf9eeqF.png) that only accepts numbers. |
+| `float` `double` `decimal` | A text entry box ![Text Entry](https://i.imgur.com/Wf9eeqF.png) that only accepts decimals. |
+| `alphabetic` `alphabetical` `alphabet` | A text entry box ![Text Entry](https://i.imgur.com/Wf9eeqF.png) that only accepts letters. |
+| `alphanumeric` `alphanumeral` `alphanumerical` | A text entry box ![Text Entry](https://i.imgur.com/Wf9eeqF.png) that only accepts letters and numbers. |
+| `string` `text` | A text entry box ![Text Entry](https://i.imgur.com/Wf9eeqF.png) that only accepts letters, numbers, and spaces. |
+| `bool` `boolean` `switch` | A toggle switch ![Toggle Switch (On)](https://i.imgur.com/3lDUPB2.png) ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png)  with only two states, `0` and `1`. |
 | `label` | A label that cannot be changed by the user. |
-| `any` | A text input that accepts any character. |
+| `any` | A text entry box ![Text Entry](https://i.imgur.com/Wf9eeqF.png) that accepts any character. |
 
 ### Libraries
 
