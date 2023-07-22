@@ -6,9 +6,7 @@ See the [Workshop](Workshop) page for information on how to author video/audio e
 
 ## Troubleshooting
 
-Need help? Check out the [Troubleshooting](Troubleshooting) page.
-
-Still lost? Submit an [issue](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/issues), post a [discussion](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/discussions), or join the [Discord](https://discord.gg/8ppmspR6Wh).
+Need help? Submit an [issue](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/issues), post a [discussion](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/discussions), or join the [Discord](https://discord.gg/8ppmspR6Wh).
 
 ## Contributing
 
