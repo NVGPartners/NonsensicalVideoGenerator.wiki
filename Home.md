@@ -10,6 +10,10 @@ Check out [Lua Documentation](Lua-Documentation) for more in-depth documentation
 
 Need help? Submit an [issue](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/issues), post a [discussion](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/discussions), or join the [Discord](https://discord.gg/8ppmspR6Wh).
 
+## Branding
+
+Need to use the official logo and other assets? See [Branding](Branding) for branding guidelines.
+
 ## License
 
 This project is closed source and is not licensed for modification or redistribution.
