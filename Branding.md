@@ -124,6 +124,16 @@ The tiled background is only available in PNG format.
 
 ![Nonsensical Video Generator Background](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/8x/nvg-tiles.png)
 
+## Margins
+
+The logotype is placed within a 2U right gap from the edge of the logo text.
+
+From the top and bottom, a 1U gap is used.
+
+No 1U gap is necessary for the left side of the logo.
+
+![Margin Guidelines](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/nvg-logo-margins.png)
+
 ## Font
 
 The font used for the logo is [Munro Small by Ten by Twenty](https://www.fontspace.com/munro-font-f14903).
@@ -165,16 +175,6 @@ Otherwise, the element may appear off-center.
 ## Border
 
 The window border is a 4U light grey inner border that is inset from the edge.
-
-## Margins
-
-The logotype is placed within a 2U right gap from the edge of the logo text.
-
-From the top and bottom, a 1U gap is used.
-
-No 1U gap is necessary for the left side of the logo.
-
-![Margin Guidelines](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/nvg-logo-margins.png)
 
 ## Resolution
 
