@@ -2,7 +2,7 @@ This page contains the documentation for the Lua effect API.
 
 For instructions on how to create an effect and submit it to the Steam Workshop, see [Workshop](Workshop).
 
-## Querying and Libraries
+## Querying
 
 The Lua effect API allows your effect to define its own custom settings that can be configured by the user.
 
@@ -72,6 +72,79 @@ When writing the `Query()` function, you can define your own libraries by adding
 `path` is the internal file folder name that will be used to store the library.
 `type` is the type of media that the library will contain. This can be `video` or `audio`.
 
+#### Usage
+
+Libraries can be accessed from the `functions` table.
+
+```lua
+local music = functions.getRandomLibraryFile("audio", "music")
+```
+
+This will return a placeholder value, not the direct file path.
+
+Running commands with this placeholder value will internally use the correct file path.
+
+### User Consent
+
+For privileged functions, you must specify intents that the user must consent to before the effect can be used.
+
+When writing the `Query()` function, you can define your own intents by adding them to the `intents` table.
+
+```lua
+["userconsent"] = {
+    ["consents"] = {
+        {
+            ["flag"] = "ExecutePrograms",
+            ["params"] = {
+                "yt-dlp"
+            }
+        },
+        {
+            ["flag"] = "DownloadFiles",
+            ["params"] = {
+                "http://example.com/example.mp4",
+            }
+        },
+        {
+            ["flag"] = "AddToLibrary",
+            ["params"] = {
+                "rickastley_nevergonnagiveyouup.mp3"
+            }
+        },
+    }
+}
+```
+
+`consents` is a list of intents shown to the user when the effect is first loaded.
+
+Updating this table at any time will require users to re-consent to the effect.
+
+#### Intents
+
+| Intent | Description |
+| ------ | ----------- |
+| `ExecutePrograms` | Allows the effect to execute programs on the user's computer. |
+| `DownloadFiles` | Allows the effect to download files from the internet. |
+| `AddToLibrary` | Allows the effect to add files to the user's library. |
+
+You must specify a list of parameters for each intent.
+
+These are either file paths or URLs and are shown to the user when the effect needs consent.
+
+#### Usage
+
+Here is an example of how to use download a video from YouTube and an audio file from a URL, adding them to the user's library.
+
+```lua
+if not functions.libraryHasFile("audio", "music", "rickastley_nevergonnagiveyouup.mp3") then
+    functions.executeProgram("yt-dlp", "https://www.youtube.com/watch?v=dQw4w9WgXcQ --extract-audio --audio-format mp3 --audio-quality 0 --output \"rickastley_nevergonnagiveyouup.%(ext)s\"")
+    functions.addToLibrary("audio", "music", "rickastley_nevergonnagiveyouup.mp3")
+end
+if not functions.libraryHasFile("audio", "sfx", "sample-3s.wav") then
+    functions.downloadFile("https://download.samplelib.com/wav/sample-3s.wav", "audio", "sfx")
+end
+```
+
 ## Global Functions
 
 All effects must implement the following global functions:
@@ -88,19 +161,19 @@ This function is called when the effect is started.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
-| `options` | `table` | The options table passed to the effect. |
-| `pluginSettings` | `table` | The plugin settings table passed to the effect. |
-| `functions` | `table` | The global functions table. |
+| `options` | `table` | The options table passed to the effect. See [options](#options). |
+| `pluginSettings` | `table` | The plugin settings table passed to the effect. See [pluginSettings](#pluginSettings). |
+| `functions` | `table` | The global functions table. See [functions](#functions). |
 
 #### Return Value: `boolean`
 
 ### PostCommand
 
-This function is called after each `run` command.
+This function is called after each asynchronous command is run.
 
-Because FFmpeg and other command-line tools are run asynchronously, this function is called after each command is finished.
+Usually this is used to run command-line programs such as FFmpeg or ImageMagick.
 
-You must use the `commandIndex` parameter to continue processing your effect.
+You must use the `commandIndex` parameter to continue processing your effect after using a command.
 
 ```lua
 if commandindex == 1 then
@@ -117,9 +190,9 @@ The above example shows how to run two commands in sequence.
 | `commandIndex` | `number` | The index of the command that was run. |
 | `outputResult` | `string` | The output of the command. |
 | `errorResult` | `string` | The error output of the command. |
-| `options` | `table` | The options table passed to the effect. |
-| `pluginSettings` | `table` | The plugin settings table passed to the effect. |
-| `functions` | `table` | The global functions table. |
+| `options` | `table` | The options table passed to the effect. See [options](#options). |
+| `pluginSettings` | `table` | The plugin settings table passed to the effect. See [pluginSettings](#pluginSettings). |
+| `functions` | `table` | The global functions table. See [functions](#functions). |
 
 #### Return Value: `nil`
 
@@ -157,7 +230,7 @@ This table contains user-configurable settings for the plugin.
 
 All settings are keyed by their name with their value returned as a `string`.
 
-See: [Querying and Libraries](#querying-and-libraries)
+See: [Querying](#querying-and-libraries)
 
 ### functions
 
@@ -165,28 +238,31 @@ This table contains helper functions for the effect.
 
 All inputs are sanitized to only work inside of the effect's working directory.
 
-| Key | Return Type | Description |
-| --- | ----------- | ----------- |
-| `runFFmpeg` | `nil` | Runs FFmpeg with the given arguments. |
-| `runFFprobe` | `nil` | Runs FFprobe with the given arguments. |
-| `runMagick` | `nil` | Runs ImageMagick with the given arguments. |
-| `runYtDlp` | `nil` | **Deprecated.** This will be removed in a future version. |
-| `randomDouble` | `double` | Returns a random double between the given values. |
-| `randomInt` | `int` | Returns a random integer between the given values. |
-| `randomBool` | `bool` | Returns a random boolean. |
-| `folderCreate` | `nil` | Creates a folder at the given path. |
-| `fileCopy` | `nil` | Copies a file from the first path to the second path. |
-| `fileDelete` | `nil` | Deletes a file at the given path. |
-| `fileMove` | `nil` | Moves a file from the first path to the second path. |
-| `fileExists` | `bool` | Returns whether or not a file exists at the given path. |
-| `fileWrite` | `nil` | Writes the given text to a file at the given path. |
-| `folderExists` | `bool` | Returns whether or not a folder exists at the given path. |
-| `enumerateFiles` | `function` | Iterator; returns a list of files in the given folder. |
-| `getRandomLibraryFile` | `string` | Returns a random file from the given folder. |
-| `ffmpegInstalled` | `bool` | Returns whether or not FFmpeg is installed. |
-| `ffprobeInstalled` | `bool` | Returns whether or not FFprobe is installed. |
-| `magickInstalled` | `bool` | Returns whether or not ImageMagick is installed. |
-| `ytdlpInstalled` | `bool` | **Deprecated.** This will be removed in a future version. |
+| Key | Return Type | Description | Arguments | Privilege |
+| --- | ----------- | ----------- | --------- | --------- |
+| `runFFmpeg` | `nil` | Runs FFmpeg with the given arguments. | `string`: The arguments to pass to FFmpeg. This command uses `PostCommand`. | N/A |
+| `runFFprobe` | `nil` | Runs FFprobe with the given arguments. | `string`: The arguments to pass to FFprobe. This command uses `PostCommand`. | N/A |
+| `runMagick` | `nil` | Runs ImageMagick with the given arguments. | `string`: The arguments to pass to ImageMagick. This command uses `PostCommand`. | N/A |
+| `randomDouble` | `double` | Returns a random double between the given values. | `number`: The minimum value. `number`: The maximum value. | N/A |
+| `randomInt` | `int` | Returns a random integer between the given values. | `number`: The minimum value. `number`: The maximum value. | N/A |
+| `randomBool` | `bool` | Returns a random boolean. | `nil` | N/A |
+| `folderCreate` | `nil` | Creates a folder at the given path. | `string`: The folder's name. | N/A |
+| `fileCopy` | `nil` | Copies a file from the first path to the second path. | `string`: The source file's name. `string`: The destination file's name. | N/A |
+| `fileDelete` | `nil` | Deletes a file at the given path. | `string`: The file's name. | N/A |
+| `fileMove` | `nil` | Moves a file from the first path to the second path. | `string`: The source file's name. `string`: The destination file's name. | N/A |
+| `fileExists` | `bool` | Returns whether or not a file exists at the given path. | `string`: The file's name. | N/A |
+| `fileWrite` | `nil` | Writes the given text to a file at the given path. | `string`: The file's name. `string`: The text to write. | N/A |
+| `folderExists` | `bool` | Returns whether or not a folder exists at the given path. | `string`: The folder's name. | N/A |
+| `enumerateFiles` | `function` | Iterator; returns a list of files in the given folder. | `string`: The folder's name. | N/A |
+| `getRandomLibraryFile` | `string` | Returns a random file from the given library. | `string`: The library's root type. `string`: The library's internal folder name. | N/A |
+| `ffmpegInstalled` | `bool` | Returns whether or not FFmpeg is installed. | `nil` | N/A |
+| `ffprobeInstalled` | `bool` | Returns whether or not FFprobe is installed. | `nil` | N/A |
+| `magickInstalled` | `bool` | Returns whether or not ImageMagick is installed. | `nil` | N/A |
+| `libraryHasFile` | `bool` | Returns whether or not the given file exists in the library. | `string`: The library's root type. `string`: The library's internal folder name. `string`: The file's name. | N/A |
+| `addToLibrary` | `nil` | Adds the given file to the library. | `string`: The library's root type. `string`: The library's internal folder name. `string`: The file's name. | `AddToLibrary` |
+| `downloadFile` | `nil` | Downloads the given file from a URL. This command uses `PostCommand`. | `string`: The URL to download from. `string`: Optional, the library root type. `string`: Optional, the library internal folder name. | `DownloadFiles` (`AddToLibrary` if library is specified) |
+| `executeProgram` | `nil` | Executes the given program with the given arguments. | `string`: The program's name. `string`: The arguments to pass to the program. | `ExecutePrograms` |
+
 
 ## Debugging
 
