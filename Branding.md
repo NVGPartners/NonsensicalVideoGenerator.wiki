@@ -134,6 +134,10 @@ No 1U gap is necessary for the left side of the logo.
 
 ![Margin Guidelines](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/nvg-logo-margins.png)
 
+## Steam Library
+
+Steam library assets may be found on [SteamDB](https://steamdb.info/app/2516360/) for now.
+
 ## Font
 
 The font used for the logo is [Munro Small by Ten by Twenty](https://www.fontspace.com/munro-font-f14903).
