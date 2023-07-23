@@ -16,101 +16,85 @@ It is recommended (but not required) to constrain elements to a 1U grid and an i
 
 This will ensure that the branding elements are crisp and clear, especially when using **Nearest Neighbor** scaling.
 
-## Resolution
-
-The software is designed to look its best at 2x scale.
-
-This is where the UI elements are designed for the most visual clarity.
-
-All UI elements are created at 1x scale and then scaled up to the current resolution.
-
-### 1x Scale
-
-(Not possible to set in the software)
-
-- 320x240
-
-### 2x Scale
-
-- 640x480
-
-### 4x Scale
-
-- 1280x960
-
-### 8x Scale
-
-(Not possible to set in the software)
-
-- 2560x1920
-
 ## Logo
 
 The logo is only available in PNG format.
+
+Using a shadow is recommended.
+
+The no shadow variant should only be used if necessary.
 
 ### 1x Scale
 
 - 72x22
 - 71x21 (No Shadow)
 
-![Nonsensical Video Generator Logo](./branding/1x/nvg-logo.png)
-![Nonsensical Video Generator Logo (No Shadow)](./branding/1x/nvg-logo-no-shadow.png)
+![Nonsensical Video Generator Logo](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/1x/nvg-logo.png)
+![Nonsensical Video Generator Logo (No Shadow)](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/1x/nvg-logo-no-shadow.png)
 
 ### 2x Scale
 
 - 144x44
 - 142x42 (No Shadow)
 
-![Nonsensical Video Generator Logo](./branding/2x/nvg-logo.png)
-![Nonsensical Video Generator Logo (No Shadow)](./branding/2x/nvg-logo-no-shadow.png)
+![Nonsensical Video Generator Logo](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/2x/nvg-logo.png)
+![Nonsensical Video Generator Logo (No Shadow)](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/2x/nvg-logo-no-shadow.png)
 
 ### 4x Scale
 
 - 288x88
 - 284x84 (No Shadow)
 
-![Nonsensical Video Generator Logo](./branding/4x/nvg-logo.png)
-![Nonsensical Video Generator Logo (No Shadow)](./branding/4x/nvg-logo-no-shadow.png)
+![Nonsensical Video Generator Logo](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/4x/nvg-logo.png)
+![Nonsensical Video Generator Logo (No Shadow)](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/4x/nvg-logo-no-shadow.png)
 
 ### 8x Scale
 
 - 576x176
 - 568x168 (No Shadow)
 
-![Nonsensical Video Generator Logo](./branding/8x/nvg-logo.png)
-![Nonsensical Video Generator Logo (No Shadow)](./branding/8x/nvg-logo-no-shadow.png)
+![Nonsensical Video Generator Logo](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/8x/nvg-logo.png)
+![Nonsensical Video Generator Logo (No Shadow)](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/8x/nvg-logo-no-shadow.png)
 
 ## Icon
 
 The icon is only available in PNG format.
+
+Using a shadow is recommended.
+
+The no shadow variant should only be used if necessary.
 
 ### 1x Scale
 
 - 20x20
 - 19x19 (No Shadow)
 
-![Nonsensical Video Generator Icon](./branding/1x/nvg-icon.png)
+![Nonsensical Video Generator Icon](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/1x/nvg-icon.png)
+![Nonsensical Video Generator Icon (No Shadow)](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/1x/nvg-icon-no-shadow.png)
 
 ### 2x Scale
 
 - 40x40
 - 38x38 (No Shadow)
 
-![Nonsensical Video Generator Icon](./branding/2x/nvg-icon.png)
+![Nonsensical Video Generator Icon](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/2x/nvg-icon.png)
+![Nonsensical Video Generator Icon (No Shadow)](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/2x/nvg-icon-no-shadow.png)
 
 ### 4x Scale
 
 - 80x80
 - 76x76 (No Shadow)
 
-![Nonsensical Video Generator Icon](./branding/4x/nvg-icon.png)
+![Nonsensical Video Generator Icon](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/4x/nvg-icon.png)
+![Nonsensical Video Generator Icon (No Shadow)](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/4x/nvg-icon-no-shadow.png)
 
 ### 8x Scale
 
 - 160x160
 - 152x152 (No Shadow)
 
-![Nonsensical Video Generator Icon](./branding/8x/nvg-icon.png)
+![Nonsensical Video Generator Icon](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/8x/nvg-icon.png)
+![Nonsensical Video Generator Icon (No Shadow)](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/8x/nvg-icon-no-shadow.png)
 
 ## Background
 
@@ -120,25 +104,25 @@ The tiled background is only available in PNG format.
 
 - 28x28
 
-![Nonsensical Video Generator Background](./branding/1x/nvg-tiles.png)
+![Nonsensical Video Generator Background](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/1x/nvg-tiles.png)
 
 ### 2x Scale
 
 - 56x56
 
-![Nonsensical Video Generator Background](./branding/2x/nvg-tiles.png)
+![Nonsensical Video Generator Background](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/2x/nvg-tiles.png)
 
 ### 4x Scale
 
 - 112x112
 
-![Nonsensical Video Generator Background](./branding/4x/nvg-tiles.png)
+![Nonsensical Video Generator Background](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/4x/nvg-tiles.png)
 
 ### 8x Scale
 
 - 224x224
 
-![Nonsensical Video Generator Background](./branding/8x/nvg-tiles.png)
+![Nonsensical Video Generator Background](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/8x/nvg-tiles.png)
 
 ## Font
 
@@ -188,7 +172,35 @@ From the top and bottom, a 1U gap is used.
 
 No 1U gap is necessary for the left side of the logo.
 
-![Margin Guidelines](./branding/nvg-logo-margins.png)
+![Margin Guidelines](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/nvg-logo-margins.png)
+
+## Resolution
+
+The software is designed to look its best at 2x scale.
+
+This is where the UI elements are designed for the most visual clarity.
+
+All UI elements are created at 1x scale and then scaled up to the current resolution.
+
+### 1x Scale
+
+(Not possible to set in the software)
+
+- 320x240
+
+### 2x Scale
+
+- 640x480
+
+### 4x Scale
+
+- 1280x960
+
+### 8x Scale
+
+(Not possible to set in the software)
+
+- 2560x1920
 
 ## Gradient
 
