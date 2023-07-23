@@ -126,9 +126,11 @@ The tiled background is only available in PNG format.
 
 ## Font
 
-The font used for the logo is `Munro Small` by [Ten by Twenty](https://www.tenbytwenty.com/).
+The font used for the logo is [Munro Small by Ten by Twenty](https://www.fontspace.com/munro-font-f14903).
 
-Other UI elements use `Munro` by [Ten by Twenty](https://www.tenbytwenty.com/).
+Other UI elements use [Munro by Ten by Twenty](https://www.fontspace.com/munro-font-f14903).
+
+This font is licensed under the [SIL Open Font License](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL).
 
 Sizes are in pixels.
 
