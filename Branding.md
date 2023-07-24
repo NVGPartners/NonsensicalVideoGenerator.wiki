@@ -130,7 +130,7 @@ The logotype is placed within a 2U right gap from the edge of the logo text.
 
 From the top and bottom, a 1U gap is used.
 
-No 1U gap is necessary for the left side of the logo.
+No 1U gap is necessary for the left side of the logo, but it's recommended.
 
 ![Margin Guidelines](https://raw.githubusercontent.com/KiwifruitDev/NonsensicalVideoGenerator/main/branding/nvg-logo-margins.png)
 
