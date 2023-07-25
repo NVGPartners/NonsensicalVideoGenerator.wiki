@@ -84,6 +84,10 @@ Once ready, click on **Start Rendering** ![Button](https://i.imgur.com/t7CLmjK.p
 
 To view debugging and other useful information, press `F5` to open the console.
 
+You can also keep the temporary effect working directory after rendering by setting `HiddenKeepTemporaryJobFolders` to `true` in `Options.json`
+
+This will let you see which files were output by your effect.
+
 ![Console](https://i.imgur.com/G0FHiGJ.png)
 
 ## Selecting Workshop Tags
