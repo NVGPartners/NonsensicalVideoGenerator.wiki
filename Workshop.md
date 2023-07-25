@@ -90,6 +90,8 @@ You can also keep the temporary effect working directory after rendering by sett
 
 This will let you see which files were output by your effect.
 
+There is also the `HiddenVerbose` option which when set to `true`, will output FFmpeg and other commands to the in-app console.
+
 ## Selecting Workshop Tags
 
 Once you're happy with the effect, you can publish it to the Steam Workshop.
