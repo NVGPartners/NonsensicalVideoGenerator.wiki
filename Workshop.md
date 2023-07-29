@@ -140,19 +140,7 @@ Remix Effect
 ```bbcode
 Applies a stutter loop to the beat.
 Uses the Remix library.
-
-[h2]Default Media[/h2]
-Press "Click to Download Media" in the Remix library and copy below:
-[code]https://cdn.discordapp.com/attachments/1131732482404913163/1131785721590599731/300_this_is_sparta.mp3
-https://cdn.discordapp.com/attachments/1131732482404913163/1131785720198090922/300_this_is_sparta_alt.mp3
-https://cdn.discordapp.com/attachments/1131732482404913163/1131785720525230150/trance_v4.mp3
-https://cdn.discordapp.com/attachments/1131732482404913163/1131785721154371585/trance_v4_alt.mp3[/code]
-Then paste in the software to download them.
 ```
-
-Listing library types and recommended media is not performed by the template.
-
-You will need to do this yourself.
 
 ## Updating the Effect
 
