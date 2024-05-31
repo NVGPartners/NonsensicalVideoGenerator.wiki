@@ -2,6 +2,8 @@ This page illustrates how to submit custom video/audio effects to the [Steam Wor
 
 For further Lua documentation, see [Lua Documentation](Lua-Documentation).
 
+By default, the Lua templates are set up to use localization. See [Localization](Localization) for more information.
+
 ## Prerequisites
 
 - [Nonsensical Video Generator](https://store.steampowered.com/app/2516360/Nonsensical_Video_Generator/) installed on Steam.
@@ -11,7 +13,7 @@ For further Lua documentation, see [Lua Documentation](Lua-Documentation).
 
 Effects can easily be created using a template from within the software.
 
-To do so, open **Nonsensical Video Generator** and head to the **Effects** tab.
+To do so, open **Nonsensical Video Generator** and head to the **Addons** tab.
 
 Then, click on the **Workshop Effect Management** button to start the process.
 
@@ -21,29 +23,35 @@ Then, click on the **Workshop Effect Management** button to start the process.
 
 The following interactable controls are available:
 
-- **Effect Name** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
-    - The name of the effect. This will be used as the title of the effect in the Steam Workshop.
-    - The title on the Steam Workshop will be suffixed by `Effect`. This does not affect the name or file name.
-    - Default: `My Effect`
-- **Effect File Name** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
-    - The internal name of the effect. This will be used as the name of the effect's folder and file under a `.lua` extension.
-    - Default: `myeffect`
+- **Addon Name** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
+    - The name of the addon. This will be used as the title of the addon in the Steam Workshop.
+    - The title on the Steam Workshop will be suffixed by the type of addon automatically, so don't add it here.
+    - Default: `Untitled`
+- **Addon File Name** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
+    - The internal name of the addon. This will be used as the name of the addon's folder and file under a `.lua` extension.
+    - Default: `untitled`
 - **Minimal Template** ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png)
     - Toggles whether to use the minimal template or not.
     - Default: `Off`
+- **Theme Template** ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png)
+    - Toggles whether to use the theme template or not.
+    - Default: `Off`
 - **Back** ![Button](https://i.imgur.com/t7CLmjK.png)
-    - Returns to the **Effects** tab.
+    - Returns to the **Addons** tab.
 - **Reload All** ![Button](https://i.imgur.com/t7CLmjK.png)
     - Removes all effect libraries, updates Steam Workshop subscriptions, and re-queries Lua scripts.
-    - This should be pressed after updating the effect script as they are only run once otherwise.
+    - This should be pressed after updating the addon script as they are only run once otherwise.
+    - For themes, this will update metadata such as colors.
 - **Create** ![Button](https://i.imgur.com/t7CLmjK.png)
-    - Creates the effect using the specified parameters and returns to the **Effects** tab.
+    - Creates the addon using the specified parameters and returns to the **Addons** tab.
 
 ### Editing the Effect
 
-Once created, the effect can be edited by clicking on its name in the effect list.
+Once created, the addon can be edited by right clicking on its name in the addon list.
 
 This will open `code` on your computer, which is the application name for **Visual Studio Code**.
+
+If you'd like to view the containing directory, you must right click on a stock addon to view the `stock` directory.
 
 ##### See [**Prerequisites**](#prerequisites) for more information.
 
@@ -53,14 +61,14 @@ Your **Visual Studio Code** window should look like this:
 
 The built-in documentation of the non-minimal template should be enough to get you started.
 
-The effect created by the template will perform a speed up or slow down with either an increase in contrast or inverted colors.
+The addon created by the template will contain an effect that performs a speed up or slow down with either an increase in contrast or inverted colors.
 
 ### Effect Settings and Libraries
 
-The effect template uses the following settings:
+The addon template uses the following settings:
 
 - **Chance Roll** ![Text Entry](https://i.imgur.com/Wf9eeqF.png)
-    - Out of 100, chance for which effect to apply.
+    - Out of 100, chance for which addon to apply.
     - This is what determines whether to slow down or speed up the video.
     - Default: `50`
 
@@ -70,13 +78,13 @@ No libraries are used by default, but if you are using any, you should add them 
 
 ### Testing the Effect
 
-To test the effect, head back to **Nonsensical Video Generator**, head to the **Effects** tab, click on the **Workshop Effect Management** button, and then finally click **Reload All** ![Button](https://i.imgur.com/t7CLmjK.png) to update the effect libraries.
+To test the effect, head back to **Nonsensical Video Generator**, head to the **Addons** tab, click on the **Workshop Effect Management** button, and then finally click **Reload All** ![Button](https://i.imgur.com/t7CLmjK.png) to update the effect libraries.
 
 This page will be kept open when you visit a different tab, such as the **Generate** tab.
 
 To test the effect, make sure it's the only effect enabled and then visit the **Generate** tab.
 
-You might want to increase the **Effect Chance** ![Text Entry](https://i.imgur.com/Wf9eeqF.png) to make it more likely to appear.
+You might want to increase the **Addon Chance** ![Text Entry](https://i.imgur.com/Wf9eeqF.png) to make it more likely to appear.
 
 Once ready, click on **Start Rendering** ![Button](https://i.imgur.com/t7CLmjK.png) to start the rendering process.
 
@@ -96,20 +104,20 @@ There is also the `HiddenVerbose` option which when set to `true`, will output F
 
 Once you're happy with the effect, you can publish it to the Steam Workshop.
 
-To do so, head to the **Effects** tab, click on your effect's **Settings** button, and then click on **Publish** ![Button](https://i.imgur.com/t7CLmjK.png).
+To do so, head to the **Addons** tab, click on your effect's **Settings** button, and then click on **Publish** ![Button](https://i.imgur.com/t7CLmjK.png).
 
 You will be prompted to select a few tags with toggle switches ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png) next to them.
 
 ![Workshop Tags Subpage](https://i.imgur.com/EPA2kaT.png)
 
-By default, the effect template would use the following tags:
+The following root library tags are available:
 
-- **Video** ![Toggle Switch (On)](https://i.imgur.com/3lDUPB2.png)
-    - This effect applies contrast and color changes to the video.
-    - Therefore, it is a video effect.
-- **Audio** ![Toggle Switch (On)](https://i.imgur.com/3lDUPB2.png)
-    - This effect primarily slows down or speeds up the video and audio.
-    - Because the audio is affected, this is an audio effect.
+- **Video** ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png)
+    - Select if this effect uses a Video library.
+- **Audio** ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png)
+    - Select if this effect uses an Audio library.
+- **Image** ![Toggle Switch (Off)](https://i.imgur.com/a0bzOmB.png)
+    - Select if this effect uses an Image library.
 
 No libraries are used by default, but if you are using any, you should select the appropriate tags.
 
@@ -144,7 +152,7 @@ Uses the Remix library.
 
 ## Updating the Effect
 
-To update the effect at any time, head to the **Effects** tab, click on your effect's **Settings** button, and then click on **Publish** ![Button](https://i.imgur.com/t7CLmjK.png) again.
+To update the effect at any time, head to the **Addons** tab, click on your effect's **Settings** button, and then click on **Publish** ![Button](https://i.imgur.com/t7CLmjK.png) again.
 
 If you see **View Workshop** ![Button](https://i.imgur.com/t7CLmjK.png), then the effect can be updated without creating a listing.
 
