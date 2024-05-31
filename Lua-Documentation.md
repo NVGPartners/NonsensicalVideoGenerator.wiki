@@ -2,6 +2,8 @@ This page contains the documentation for the Lua effect API.
 
 For instructions on how to create an effect and submit it to the Steam Workshop, see [Workshop](Workshop).
 
+By default, the Lua templates are set up to use localization. See [Localization](Localization) for more information.
+
 ## Querying
 
 The Lua effect API allows your effect to define its own custom settings that can be configured by the user.
@@ -131,6 +133,8 @@ You must specify a list of parameters for each intent.
 
 These are either file paths or URLs and are shown to the user when the effect needs consent.
 
+**Note: Do not use `cdn.discordapp.com` as a download URL. Discord links expire after a short period of time.**
+
 #### Usage
 
 Here is an example of how to use download a video from YouTube and an audio file from a URL, adding them to the user's library.
@@ -152,6 +156,11 @@ All effects must implement the following global functions:
 ### Query
 
 This function is called when the effect is first loaded.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `localeName` | `string` | The current locale name. See [Localization](Localization). |
+| `localizationTokens` | `table` | The localization tokens for the current locale. See [Localization](Localization). |
 
 #### Return Value: `table`
 
@@ -222,7 +231,8 @@ Contains global options for the video generator.
 | `height` | `number` | The height of the image. |
 | `inputVideo` | `string` | The path to the input video. |
 | `outputVideo` | `string` | The path to the output video. |
-| `workingDirectory` | `string` | **Deprecated.** This will be removed in a future version. |
+| `localeName` | `string` | The current locale name. See [Localization](Localization). |
+| `localizationTokens` | `table` | The localization tokens for the current locale. See [Localization](Localization). |
 
 ### pluginSettings
 
