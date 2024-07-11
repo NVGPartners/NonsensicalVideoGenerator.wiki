@@ -28,7 +28,8 @@ When writing the `Query()` function, you can define your own settings by adding 
     },
     {
         ["name"] = "Test Setting",
-        ["value"] = "A test toggle switch.",
+        ["tooltip"] = "A test toggle switch.",
+        ["value"] = "0",
         ["type"] = "bool"
     }
 }
@@ -37,6 +38,8 @@ When writing the `Query()` function, you can define your own settings by adding 
 The setting `Display Name` will be shown to the user in the root **Effects** tab and will not show in the settings menu. Do not append `Effect` to the end of the display name, as this will be done automatically when uploading to the [Steam Workshop](Workshop).
 
 `Description` and other `label` type settings will be used as the default description when uploading the effect to the Steam Workshop, alongside showing in the settings menu.
+
+The `tooltip` key appears when hovering over the setting.
 
 `Test Setting` will be shown as a toggle switch in the settings menu.
 
