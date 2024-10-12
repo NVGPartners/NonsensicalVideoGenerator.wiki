@@ -8,7 +8,7 @@ Check out [Lua Documentation](Lua-Documentation) for more in-depth documentation
 
 ## Troubleshooting
 
-Need help? Submit an [issue](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/issues), post a [discussion](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/discussions), or join the [Discord](https://discord.gg/8ppmspR6Wh).
+Need help? Submit an [issue](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/issues), post a [discussion](https://steamcommunity.com/app/2516360/discussions/), or join the [Discord](https://discord.gg/8ppmspR6Wh).
 
 ## Branding
 
