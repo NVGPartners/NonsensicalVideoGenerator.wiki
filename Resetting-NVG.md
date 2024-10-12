@@ -1,3 +1,5 @@
+This page contains guides on how to reset NVG's data.
+
 ## Reset Workshop Addons
 Perform the following steps to reset Workshop addons only:
 
