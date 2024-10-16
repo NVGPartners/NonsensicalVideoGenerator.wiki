@@ -4,7 +4,7 @@ This page is a reference for translators.
 
 ## Locale Format
 
-The `en_us.json` file contains all base English strings used in the application.
+The `englisb.json` file contains all base English strings used in the application.
 
 If a token does not exist in the user's chosen locale, the application will fall back to the English token.
 
@@ -31,19 +31,19 @@ The file is structured as follows:
 | `FontSmall`       | The font used for small text.                                             | `Munro`, `MunroSmall`, or `LanaPixel` |
 | `Version`         | An entry of the string tokens, versions may change for specific tokens.   | `Version0`, `Version1`, etc.          |
 
-The name of the locale file should be in the format of `{language code}_{region code}.json`. For example, `en_us.json` is the English (United States) locale file.
+The name of the locale file should be in the format of `{API language code}.json`. For example, `english.json` is the English locale file.
 
-Please refer to the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) and [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) standards for language and region codes.
+Please refer to [Languages Supported on Steam](https://partner.steamgames.com/doc/store/localization/languages) to find the correct **API language code**.
 
 ### Fonts
 
 Normally, the `Munro` font is used for most text, while `MunroSmall` is used for smaller text.
 
-Unfortunately, `Munro` does not support languages with non-Latin characters. In this case, `LanaPixel` should be used instead.
+Unfortunately, `Munro` does not support languages with non-Latin characters. In this case, `NotoSans` should be used instead.
 
 If a font does not support a specific character, it will be replaced with a `?`.
 
-For technical reasons, the Unicode IDs from `20080` to `65533` are not supported by `LanaPixel`. This range includes many characters for Chinese and Korean languages. If popular demand arises, a new font will be added to support these characters.
+For technical reasons, the Unicode IDs from `20080` to `65533` are not supported by `NotoSans`. This range includes many characters for Chinese and Korean languages. If popular demand arises, a new font will be added to support these characters.
 
 ### Tokens
 
@@ -57,7 +57,7 @@ Before contributing a new locale, please check the [issues](https://github.com/K
 
 1. Fork this repository.
 1. Create a new branch under your fork named `locale_{language code}_{region code}`.
-1. Copy the `en_us.json` file and rename it to `{language code}_{region code}.json`.
+1. Copy the `english.json` file and rename it to `{API language code}.json`.
 1. Update the `LocalizedName` field with the native name of the language and region.
 1. Update the `FontLarge` and `FontSmall` fields if necessary.
 1. Translate as many tokens as you can.
@@ -71,6 +71,6 @@ Also, indicate if you would like to be credited in the application's credits.
 
 ## Testing
 
-To test your locale, you can run NVG with `-locale {language code}_{region code}`.
+To test your locale, you can either set the locals in NVG's Options tab or run NVG with tbe `-locale {API language code}` launch option.
 
 You must place the locale file in the `locales` folder of NVG's installation directory.
