@@ -4,7 +4,7 @@ The following launch options are available to set through the Steam library prop
 | -holiday | Name of a holiday.<br>`newyearseve`<br>`anniversary`<br>`birthday`<br>`halloween`<br>`christmas`<br>`newyearsday` | Overrides the date with the specified holiday. |
 | -console |  | Shows the last `console.txt` log and immediately closes NVG. |
 | -keeplog |  | Do not clear `console.txt` before writing to it again. |
-| -seed |  | Set the current random generator seed. Not persistent. |
+| -seed |  | Sets the current random generator seed and prevents it from being changed. |
 | -nofrei0r |  | Skips setting the `FREI0R_PATH` environment variable. |
 | -v |  | Enables and saves the `HiddenVerbose` option; shows hidden console text in the in-app console. |
 | -debug |  | Enables the debug menu, which can be accessed by pressing the **DEBUG** button. |
