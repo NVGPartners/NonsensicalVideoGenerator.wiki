@@ -16,3 +16,4 @@ The following launch options are available to set through the Steam library prop
 | -fakedependencies |  | Mark `ffmpeg` and `ffprobe` as being installed even if they aren't found. |
 | -forceversion |  | Skip version checking the `ffmpeg` and `ffprobe` binaries. |
 | -forceinstall |  | Ask to install `ffmpeg` and `ffprobe` even if they're already installed. |
+| -unlockfps |  | Disables VSync and unlocks the FPS limit, same as the option in the debug menu. |
