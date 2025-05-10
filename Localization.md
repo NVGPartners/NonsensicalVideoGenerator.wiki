@@ -11,7 +11,7 @@ If a token does not exist in the user's chosen locale, the application will fall
 ```json
 {
     "Metadata": {
-        "LocalizedName": "Language (Region)",
+        "LocalizedName": "Native Language Name",
         "FontLarge": "Munro",
         "FontSmall": "MunroSmall"
     },
@@ -26,7 +26,7 @@ The file is structured as follows:
 | Field             | Description                                                             | Values                                              |
 | ----------------- | ----------------------------------------------------------------------- | --------------------------------------------------- |
 | `Metadata`        | Contains metadata about the locale file.                                |                                                     |
-| `LocalizedName`   | The native name of the language and region (if applicable).             | `English (United States)`                           |
+| `LocalizedName`   | The native name of the language and region (if applicable).             | `English`                           |
 | `FontLarge`       | The font used for large text.                                           | `Munro`, `MunroSmall`, `LanaPixel`, `LanaPixelExtended`, `NotoSans`,  or `NotoSansExtended` |
 | `FontSmall`       | The font used for small text.                                           | `Munro`, `MunroSmall`, `LanaPixel`, or `NotoSans`   |
 | `Version`         | An entry of the string tokens, versions may change for specific tokens. | `Version0` is currently the only version supported. |
