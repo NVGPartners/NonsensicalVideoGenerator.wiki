@@ -16,6 +16,8 @@ Need to use the official logo and other assets? See [Branding](Branding) for bra
 
 ## License
 
-This project is closed source and is not licensed for modification or redistribution.
+Nonsensical Video Generator is licensed under the GNU General Public License v3.0. See [LICENSE](https://github.com/NVGPartners/NonsensicalVideoGeneratorSrc/blob/dev/LICENSE) for more information.
+
+The source code is available at [NVGPartners/NonsensicalVideoGeneratorSrc](https://github.com/NVGPartners/NonsensicalVideoGeneratorSrc).
 
 Steam Workshop content is licensed under the [Steam Subscriber Agreement](https://store.steampowered.com/subscriber_agreement/).
