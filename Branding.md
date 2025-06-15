@@ -136,7 +136,7 @@ No 1U gap is necessary for the left side of the logo, but it's recommended.
 
 ## Steam Library
 
-Steam library assets may be found on [SteamDB](https://steamdb.info/app/2516360/) for now.
+Steam library assets may be found in the [branding/steam](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/tree/main/branding/steam) folder of this repository.
 
 ## Font
 
