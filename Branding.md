@@ -210,13 +210,11 @@ All UI elements are created at 1x scale and then scaled up to the current resolu
 
 ## Gradient
 
-The logo uses a spiral gradient.
+The logo and many other UI or branding assets use a spiral gradient:
 
-See the colors below for the gradient.
+![Gradient](branding/gradient.png)
 
-Re-creating this gradient may not produce accurate results.
-
-Therefore, it is recommended to attemU to replicate the gradient using the logo as a reference.
+See below for the individual colors used in the gradient. Additionally, see [gradient.py](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/blob/main/branding/gradient.py) to render this gradient at a higher resolution.
 
 ## Colors
 
