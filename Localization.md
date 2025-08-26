@@ -59,7 +59,7 @@ The value of a token is the localized text that will be displayed in the applica
 
 ## Contributing
 
-Before contributing a new locale, please check the [issues](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/issues) and the [pull requests](https://github.com/KiwifruitDev/NonsensicalVideoGenerator/pulls) to see if someone else is already working on it.
+Before contributing a new locale, please check the [issues](https://github.com/NVGPartners/NonsensicalVideoGenerator/issues) and the [pull requests](https://github.com/NVGPartners/NonsensicalVideoGenerator/pulls) to see if someone else is already working on it.
 
 Your Discord username will be used to grant you the **Translator** role in the [NVG Community Discord](https://discord.gg/8ppmspR6Wh), alongside being used to attribute you as a translator for your language in the credits for NVG.
 
