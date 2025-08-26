@@ -77,29 +77,29 @@ Your Discord username will be used to grant you the **Translator** role in the [
 1. Once finished, remove any tokens that are not translated. This will allow NVG to fallback any untranslated text to English.
 
 #### Submitting the locale file through GitHub
-1. Visit the [KiwifruitDev/NonsensicalVideoGenerator](https://github.com/KiwifruitDev/NonsensicalVideoGenerator) GitHub repository.
+1. Visit the [NVGPartners/NonsensicalVideoGenerator](https://github.com/NVGPartners/NonsensicalVideoGenerator) GitHub repository.
 1. Click on the **Fork** button in the top right corner of the repository page and then click **Create fork** on the next page.
 1. Once forked, the new repository will open as `{YourGitHubUsername}/NonsensicalVideoGenerator`.
 1. Navigate to the `locales` folder through GitHub and click **Add file** and then **Upload files**.
 1. Drag and drop the `{API language code}.json` file to upload it. You can also choose it through the file picker.
 1. Add a descriptive commit name, such as `Create French locale`.
-1. Select the **Create a new branch for this commit and start a pull request.** option and type in a name for your branch. `kiwifruitdev-french-l10n` is a good example.
+1. Select the **Create a new branch for this commit and start a pull request.** option and type in a name for your branch. `username-french-l10n` is a good example.
 1. Click **Propose changes**, which will open the pull request composer. Once open, click on the **compare across forks** option.
-1. For the base repository (left side), select `KiwifruitDev/NonsensicalVideoGenerator`. You should see `Able to merge` once selected.
+1. For the base repository (left side), select `NVGPartners/NonsensicalVideoGenerator`. You should see `Able to merge` once selected.
 1. Add a title and description. Please include your Discord username/tag in the pull request description.
 1. Once finished, click **Create pull request** to submit your changes.
 
 ----------
 
 ### Updating an existing locale
-1. Visit the [KiwifruitDev/NonsensicalVideoGenerator](https://github.com/KiwifruitDev/NonsensicalVideoGenerator) GitHub repository.
+1. Visit the [NVGPartners/NonsensicalVideoGenerator](https://github.com/NVGPartners/NonsensicalVideoGenerator) GitHub repository.
 1. Click on the **Fork** button in the top right corner of the repository page and then click **Create fork** on the next page.
 1. Once forked, the new repository will open as `{YourGitHubUsername}/NonsensicalVideoGenerator`.
 1. Navigate to the `locales` folder through GitHub and open the `{API language code}.json` associated with the language you'd like to update.
 1. Edit the file with any changes you'd like to make.
 1. Add a descriptive commit name, such as `Update French locale to fix ...`.
-1. Select the **Create a new branch for this commit and start a pull request.** option and type in a name for your branch. `kiwifruitdev-french-patch-1` is a good example.
+1. Select the **Create a new branch for this commit and start a pull request.** option and type in a name for your branch. `username-french-patch-1` is a good example.
 1. Click **Propose changes**, which will open the pull request composer. Once open, click on the **compare across forks** option.
-1. For the base repository (left side), select `KiwifruitDev/NonsensicalVideoGenerator`. You should see `Able to merge` once selected.
+1. For the base repository (left side), select `NVGPartners/NonsensicalVideoGenerator`. You should see `Able to merge` once selected.
 1. Add a title and description. Please include your Discord username/tag in the pull request description.
 1. Once finished, click **Create pull request** to submit your changes.
