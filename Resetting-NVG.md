@@ -14,7 +14,7 @@ Perform the following steps to reset Workshop addons only:
 
 ![Subscribed items](https://i.imgur.com/bQN9tF2.png)
 ![Unsubscribe from All](https://i.imgur.com/C1LcP9x.png)
-![Browse local files](https://i.imgur.com/swI62uE.png)
+![Browse local files](https://i.imgur.com/OfGlY8X.png)
 
 ## Reset Save Data
 To reset all user data of NVG, perform the following steps:
