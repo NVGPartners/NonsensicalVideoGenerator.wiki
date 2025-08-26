@@ -12,8 +12,8 @@ Perform the following steps to reset Workshop addons only:
 7. Delete all folders named with IDs.
 8. Congratulations, Workshop addons were reset!
 
-![Subscribed items](https://i.imgur.com/dCEjnRE.png)
-![Unsubscribe from All](https://i.imgur.com/xqq5Ves.png)
+![Subscribed items](https://i.imgur.com/bQN9tF2.png)
+![Unsubscribe from All](https://i.imgur.com/C1LcP9x.png)
 ![Browse local files](https://i.imgur.com/swI62uE.png)
 
 ## Reset Save Data
